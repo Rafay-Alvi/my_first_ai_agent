@@ -12,4 +12,4 @@ class AIAgent:
             return f"My name is {self.name}"
 
         else:
-            return "I am processing your query."
+            return "I am your ai assistant."
