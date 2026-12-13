@@ -13,3 +13,7 @@ This is my first Python-based AI Agent.
 - Python
 - Git
 - GitHub
+
+## Learning
+
+Learning Git and GitHub for Agentic AI development.
