@@ -13,3 +13,11 @@ class AIAgent:
 
         else:
             return "I am your ai assistant."
+
+def get_agent_info():
+
+    return {
+        "name": "My First AI Agent",
+        "version": "1.0",
+        "developer": "Saylani Student"
+    }
